@@ -1,0 +1,22 @@
+.env
+*.sqlite3
+__pycache__/
+.pytest_cache/
+.streamlit/secrets.toml
+.venv/
+venv/
+data/backups/
+*.sqlite3-*
+*.log
+*.pyc
+pytest-cache-files-*/
+
+# Local editor and assistant settings
+.claude/
+.vscode/
+
+# Kept local, not published: older walkthrough deck with outdated screenshots
+docs/walkthrough/
+
+# Kept local, not published
+docs/INTERVIEW_GUIDE.md

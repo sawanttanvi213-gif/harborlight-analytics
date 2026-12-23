@@ -1,0 +1,7 @@
+experiment_key,experiment_name,design_type,unit_definition,start_date,end_date,variant,units,conversions,revenue,data_label
+EXP-CABIN-COMPARE,Cabin comparison table redesign,randomized_ab,Visitors who reached Compare cabins; conversion = started a booking,2025-09-01,2025-09-28,control,6120,1411,,synthetic_fictional
+EXP-CABIN-COMPARE,Cabin comparison table redesign,randomized_ab,Visitors who reached Compare cabins; conversion = started a booking,2025-09-01,2025-09-28,treatment,6085,1493,,synthetic_fictional
+EXP-LOYALTY-EMAIL,Loyalty offer email (members who opened vs did not open),observational,Returning customers emailed; conversion = completed booking within 14 days,2025-03-03,2025-03-30,control,4300,95,283457.63,synthetic_fictional
+EXP-LOYALTY-EMAIL,Loyalty offer email (members who opened vs did not open),observational,Returning customers emailed; conversion = completed booking within 14 days,2025-03-03,2025-03-30,treatment,2150,75,216306.29,synthetic_fictional
+EXP-FAMILY-BANNER,Family Package banner on itinerary page (pilot),randomized_ab,Visitors to family itineraries; conversion = completed booking,2025-11-03,2025-11-09,control,182,0,,synthetic_fictional
+EXP-FAMILY-BANNER,Family Package banner on itinerary page (pilot),randomized_ab,Visitors to family itineraries; conversion = completed booking,2025-11-03,2025-11-09,treatment,176,1,,synthetic_fictional

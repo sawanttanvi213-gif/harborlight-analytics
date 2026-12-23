@@ -1,0 +1,14 @@
+field,required,type,description
+date,yes,date (YYYY-MM-DD),Calendar day of the metrics.
+campaign_id,yes,text,Your campaign identifier or name. Must be consistent across days.
+channel,yes,text,"Marketing channel (e.g. Paid Search, Email). Spelling variants are merged and reported."
+impressions,yes,integer >= 0,Times the ad/post/email was shown or delivered.
+clicks,yes,integer >= 0,Link clicks. Must not exceed impressions.
+sessions,yes,integer >= 0,Visits or unique visitors attributed to the row (headers 'visitors' or 'visits' also accepted).
+orders,yes,integer >= 0,"Orders, conversions or qualified inquiries attributed to the row. Must not exceed sessions."
+revenue,yes,number >= 0,"Revenue attributed to the row, in one currency. Not profit."
+spend,yes,number >= 0,Marketing spend for the row. Use 0 for unpaid channels.
+new_customers,no,integer >= 0,Customers new to the brand. Enables 'marketing cost per new customer' (not a full CAC).
+objective,no,text,Campaign objective label.
+device,no,text,"Device category, if exported at that granularity."
+segment,no,text,"Customer segment, if exported at that granularity."

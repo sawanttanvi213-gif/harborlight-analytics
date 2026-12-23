@@ -1,0 +1,39 @@
+file,field,type,description
+all travel files,data_label,text,Always 'synthetic_fictional'. These files are invented and are not real business results.
+travel_campaign_performance_synthetic.csv,date,date,Calendar day (2024-01-01 to 2025-12-31; includes leap day 2024-02-29).
+travel_campaign_performance_synthetic.csv,campaign_id,text,Fictional campaign identifier.
+travel_campaign_performance_synthetic.csv,channel,text,"Marketing channel: Paid Search, Paid Social, Display, Affiliate, Email, Organic Search."
+travel_campaign_performance_synthetic.csv,customer_type,text,"first_time or returning, at the time of the visit or booking (booking-level status)."
+travel_campaign_performance_synthetic.csv,offer_type,text,"Offer shown: Early Booking, Family Package, Loyalty Offer (returning customers only), No Offer."
+travel_campaign_performance_synthetic.csv,promotion_active,0/1,1 if a planned sitewide promotion was running that day (known in advance).
+travel_campaign_performance_synthetic.csv,impressions,integer,"Ad impressions, email sends or search impressions."
+travel_campaign_performance_synthetic.csv,clicks,integer,Clicks. Never exceeds impressions.
+travel_campaign_performance_synthetic.csv,visitors,integer,Daily unique visitors who reached the landing page (visit-level: a person visiting on two days counts twice).
+travel_campaign_performance_synthetic.csv,bookings,integer,Completed bookings. Equals the number of rows in the cohort file for the same keys.
+travel_campaign_performance_synthetic.csv,revenue,number (USD),Booking revenue net of discounts. Not profit.
+travel_campaign_performance_synthetic.csv,spend,number (USD),Media or programme cost. 0 for Organic Search.
+travel_campaign_performance_synthetic.csv,discount_cost,number (USD),Discount given on the bookings (gross value minus revenue).
+travel_campaign_performance_synthetic.csv,new_customers,integer,Bookings by first-time customers (equal to bookings on first_time rows).
+travel_booking_journey_synthetic.csv,week_start,date,Monday of the week. The last week of 2025 is partial (3 days).
+travel_booking_journey_synthetic.csv,channel / customer_type / offer_type,text,Same definitions as the campaign file.
+travel_booking_journey_synthetic.csv,campaign_id,text,Campaign of the session's entry (same IDs as the campaign file). Lets the funnel be segmented by campaign. Device type is not recorded.
+travel_booking_journey_synthetic.csv,landing_page ... complete_booking,integer,Visitors reaching each of the six funnel stages. Closed funnel: each stage is a subset of the previous one.
+travel_customer_cohorts_synthetic.csv,booking_id,text,Unique booking identifier.
+travel_customer_cohorts_synthetic.csv,booking_date,date,Date the booking was completed.
+travel_customer_cohorts_synthetic.csv,customer_id,text,Fictional customer identifier (no personal data).
+travel_customer_cohorts_synthetic.csv,customer_first_booking_date,date,"Date of the customer's first ever booking, from the fictional CRM (can be before 2024)."
+travel_customer_cohorts_synthetic.csv,customer_type,text,Booking-level status: first_time if this booking is the customer's first ever booking.
+travel_customer_cohorts_synthetic.csv,gross_booking_value / discount_amount / revenue,number (USD),revenue = gross_booking_value - discount_amount.
+travel_offer_performance_synthetic.csv,month,YYYY-MM,Calendar month.
+travel_offer_performance_synthetic.csv,visitors / bookings / revenue / discount_cost / gross_booking_value,number,Monthly totals by offer and customer type; reconcile with the campaign file.
+travel_mmm_weekly_synthetic.csv,week_start,date,"Monday of each week, 2023-01-02 to 2025-12-22 (156 weeks). Separate simulation used only by the educational MMM."
+travel_mmm_weekly_synthetic.csv,spend_paid_search / spend_paid_social / spend_display / spend_affiliate,number (USD),Weekly media spend by channel. Display runs in bursts; each channel has dark weeks so effects can be separated.
+travel_mmm_weekly_synthetic.csv,promo_days / holiday_days / competitor_price_index,number,"Controls: promotion days in the week, public-holiday days, competitor price index (1.0 = parity)."
+travel_mmm_weekly_synthetic.csv,bookings / revenue,number,"Weekly outcome generated from known adstock, saturation and baseline parameters plus noise."
+travel_mmm_ground_truth_synthetic.csv,true_contrib_<channel> / true_baseline / true_media_bookings,number,The simulation's true weekly contributions. Exists only because the data is simulated; used to test how well the MMM recovers the answer.
+travel_experiment_results_synthetic.csv,experiment_key / experiment_name,text,Fictional experiment identifier and name.
+travel_experiment_results_synthetic.csv,design_type,text,randomized_ab (random assignment) or observational (no random assignment).
+travel_experiment_results_synthetic.csv,unit_definition,text,What one unit is and what counts as a conversion.
+travel_experiment_results_synthetic.csv,variant,text,control or treatment.
+travel_experiment_results_synthetic.csv,units / conversions,integer,Units exposed and units that converted (binary outcome).
+travel_experiment_results_synthetic.csv,revenue,number (USD) or blank,"Revenue from converting units, when measured."
