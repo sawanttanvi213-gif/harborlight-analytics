@@ -9,6 +9,8 @@ first-time and returning customers, and how can we prioritize opportunities to i
 Stack: Python, Streamlit, pandas, NumPy, scikit-learn, SciPy, Plotly, SQLite, Pydantic, Pytest. OpenAI is optional;
 the app runs fully offline without a key.
 
+**Try it live:** [harborlight-analytics-glxwz45xoqjncwsmkxepta.streamlit.app](https://harborlight-analytics-glxwz45xoqjncwsmkxepta.streamlit.app/) (it may take a minute to wake up if nobody has opened it recently).
+
 A 21-page visual guide to every screen is in [docs/Harborlight_Visual_Guide.pdf](docs/Harborlight_Visual_Guide.pdf).
 
 *About the data:* Harborlight Voyages is a fictional cruise line and its data is simulated. It is not affiliated with
@@ -110,6 +112,7 @@ Docs: [Runbook](docs/RUNBOOK.md) ·
 
 ## Deployment
 
-Not deployed. If you deploy to Streamlit Community Cloud, set `MI_DEMO_AI = "1"` under *Settings → Secrets*. The
+Live on Streamlit Community Cloud at <https://harborlight-analytics-glxwz45xoqjncwsmkxepta.streamlit.app/>. It runs from
+the `main` branch with `MI_DEMO_AI = "1"` under *Settings → Secrets*, and redeploys on every push. The
 container filesystem is ephemeral, so the SQLite file resets on redeploy, which is fine for this simulated data. There
 is no authentication: do not load real customer data into a public deployment.
